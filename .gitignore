@@ -1,0 +1,62 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+eggs/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Environments
+.env
+.venv
+venv/
+env/
+/venv
+/env
+pip-log.txt
+pip-delete-this-file.txt
+
+# Editors/IDE specific files
+.vscode/  # VS Code
+.idea/    # PyCharm/IntelliJ
+*.iml
+*.iws
+*.ipr
+*.swp
+*~
+.DS_Store # Mac specific file
+
+# Jupyter Notebook files
+.ipynb_checkpoints
+
+# Testing
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Documentation
+docs/_build/
+
+# Sphinx documentation
+build/
+_build/
+
+# Setuptools specific files
+.setuptools-git-cache
+
+# Temporary files created by some tools
+*.log
+*.tmp
+temp/
+tmp/
